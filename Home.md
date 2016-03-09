@@ -5,7 +5,7 @@ Welcome to the Python-Ansar wiki!
 Connect your application to Iran Bank Ansar payment gateway <br>
 
 ## Install?
-1- Download this package from main page and run : `python setup.py install`
+1- Download this package from main page and run : `python setup.py install` <br>
 2- sudo pip install pyansar
 
 
